@@ -29,7 +29,7 @@ A full-stack document-based chatbot using Python, Streamlit, and Google Gemini A
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/sushantdagar/document-chatbot.git
+git clone https://github.com/Apple1478/Document-ChatBox.git
 cd document-chatbot
 ```
 
